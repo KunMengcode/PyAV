@@ -323,6 +323,14 @@ class Packet(Buffer):
         to_avrational(value, cython.address(self.ptr.time_base))
 
     @property
+    def time_real_sec(self):
+        return self.ptr.time_real_sec
+
+    @property
+    def time_real_usec(self):
+        return self.ptr.time_real_usec
+
+    @property
     def pts(self):
         """
         The presentation timestamp in :attr:`time_base` units for this packet.

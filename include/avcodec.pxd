@@ -387,6 +387,8 @@ cdef extern from "libavcodec/avcodec.h" nogil:
         void *opaque
         AVBufferRef *opaque_ref
         AVRational time_base
+        int time_real_sec
+        int time_real_usec
 
     cdef int avcodec_fill_audio_frame(
         AVFrame *frame,

@@ -89,6 +89,8 @@ class Packet(Buffer, Generic[StreamT]):
     is_discard: bool
     is_trusted: bool
     is_disposable: bool
+    time_real_sec: int
+    time_real_usec: int
 
     def __init__(self: Packet[Stream], input: int | bytes | None = None) -> None: ...
 
